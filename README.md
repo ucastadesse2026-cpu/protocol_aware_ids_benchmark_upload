@@ -42,7 +42,7 @@ Outputs: `results/tables/*.csv|*.md` (Tables 3-9, plus `gap_per_seed.csv`) and `
 
 `data/` parser, schema, preprocessing, synthetic generators · `models/` six families + NumPy MLP (surrogate) · `attacks/` standard, conformant, validator · `defenses/` AT, PAA · `evaluation/` metrics, gap, τ, onboard · `experiments/` one script per phase · `make_tables.py` · `tests/` · `configs/`.
 
-## Design decisions and assumptions
+## Implementation notes
 
 1. **Threat model:** only attack-class samples are perturbed; accuracy under attack = accuracy over the whole test set.
 2. **Common features (Fc):** terrestrial flows and CCSDS windows are mapped to the same duration/bytes/packet features (`core`: 4, `extended`: 8). NSL-KDD supports `core` only. Direction: **TC = forward, TM = backward** (assumption). Information specific to each domain is discarded - a limitation.
